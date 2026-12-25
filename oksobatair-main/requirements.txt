@@ -1,0 +1,2 @@
+# Semua skrip training memakai pustaka standar Python.
+# Tidak ada paket pip eksternal yang dibutuhkan.

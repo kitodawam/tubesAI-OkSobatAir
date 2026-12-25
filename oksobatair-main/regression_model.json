@@ -1,0 +1,29 @@
+{
+  "method": "ordinary least squares; predictors standardized using training data",
+  "features": [
+    "discharge_vol_obs",
+    "precipitation_mean",
+    "temperature_mean",
+    "humidity_mean"
+  ],
+  "target": "water_level_obs",
+  "feature_means": [
+    13.122879114272832,
+    2.9846801262461797,
+    6.701838084264316,
+    80.64268623816442
+  ],
+  "feature_scales": [
+    15.097223461834478,
+    5.467204460428012,
+    7.253428642084566,
+    10.059860297596057
+  ],
+  "coefficients_intercept_then_standardized_features": [
+    105.39562146185061,
+    33.43172998140277,
+    -0.17365282551143135,
+    -1.8928325114540987,
+    2.5291280994625542
+  ]
+}
